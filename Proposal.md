@@ -1,4 +1,3 @@
-# Proposal 
 ## Format 
 We’ve outlined a suggested structure for your proposal below. You are free to adapt this or use an alternate structure: 
 
