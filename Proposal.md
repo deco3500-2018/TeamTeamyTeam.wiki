@@ -30,3 +30,4 @@ The team should provide a SCORE analysis of the project and team. In conducting 
 * Challenges around the project - concept, domain, access etc 
 * Options - what opportunities & risks exist in the project concept, project workload or approach, team dynamics. Every opportunity is a risk, and every risk is an opportunity. 
 * Responses - how others might respond to the project
+* Effectiveness - how will we make it work
