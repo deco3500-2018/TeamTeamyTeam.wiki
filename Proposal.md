@@ -1,6 +1,3 @@
-## Format 
-We’ve outlined a suggested structure for your proposal below. You are free to adapt this or use an alternate structure: 
-
 ## Introduction 
 What is your project and what are you trying to achieve by the end of the semester. 
 
