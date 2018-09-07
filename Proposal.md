@@ -20,7 +20,7 @@ Concepts of Ubiquitous Computing should be applied to the project as it will ena
 Our system will take design cues from these existing solutions however will look to innovate the space mitigating pitfalls. We will be designing software that is completely disconnected from the online social media environment and is to be monitored by teaching staff. This allows for a nurturing introduction to the online environment and means teachers have the opportunity to discuss topics such as cyberbullying, anonymity and permanence of digital footprint before kids are met with the sometimes harsh reality of Social Media. It provides kids with the opportunity to learn healthy habits with regards to social media through the empowerment of teachers. The project will however primarily be an educational tool that blends into the schools ecosystem as we are not trying to disrupt the classroom. 
 
 ## Plan of Work
-Table 1: Timeline of work breakdown
+Table 1: Timeline of work breakdown.
 
 | Milestone     |    Week          |  Description  |
 | ------------- | ------------- | ------------- |
