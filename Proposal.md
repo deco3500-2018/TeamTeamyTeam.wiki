@@ -22,10 +22,10 @@ Our system will take design cues from these existing solutions however will look
 ## Plan of Work
 Table 1: Timeline of work breakdown
 
-| Milestone     | Week | Description |
-| ------------- | ------------- |
-| Team Charter  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Milestone     | Week          |  Description  |
+| ------------- | ------------- | ------------- |
+| Team Charter  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
 
 
 
