@@ -41,7 +41,7 @@ Much like my team members, I have a strong focus towards User Experience design.
 
 ## SCORE Analysis
 
-Strengths (Team and Concept):
+**Strengths (Team and Concept):**
 
 Design Experience: Each member of the team is majoring in either UX Design or Multimedia Design, and is comfortable with a wide range of design tasks and problems. Across the team we have experience with PhysComp and Digital Prototyping courses, which are closely related to the design aspects of Social & Mobile Computing. 
 
@@ -50,7 +50,7 @@ Familiarity and Attitude: The team is familiar with each other; each of us have 
 Access: The team has decent access to user groups, and a willingness to organise meetings or interview sessions with teachers (one of the two primary user groups). We also have access to a workshop and tools for any physical construction that may be required. 
 
 
-Challenges (Team and Concept):
+**Challenges (Team and Concept):**
 
 Restricted Fields: Being all UX or Multimedia designers could also present one of the biggest challenges. The team is relatively weak in regards to programming, and all generally share the same level of skill in this area. This could make programming tasks difficult, and also hard to delegate in terms of skill level. It’s likely that no member will be enthusiastic about these tasks. 
 
@@ -60,21 +60,21 @@ Resistance to Concept: We’re aware that despite the positive outcomes that we�
 
 Concept: There are certain challenging elements of the concept that could prove difficult to solve. This includes the physicality of the system (do we limit the proposal to classrooms with iPads? Do we limit the system to one central device?), and striking the balance between using the system to incentivise classwork and using the system so much that it becomes distracting/the sole focus of the classwork. 
 
-Options (Opportunities and Risks):
+**Options (Opportunities and Risks):**
 
 Concept: With the concept, there is a great opportunity to heavily incentivise effective learning and quality classwork in a way that the young students of today understand and respond to. We can also design a system that prepares children for the inevitability of social media, teaching them how to use it correctly and safely. While there is the potential for very positive outcomes from the concept, there is also the risk of designing something non-beneficial. The system design has to be just right; if it’s too engaging then it becomes a distraction and negates the influence of the teacher and the purpose of the system. However, too “educational” or unengaging and children may not even want to interact with the system, again negating the purpose of the system.
 
 Workload/Approach/Team: There is the opportunity to reinforce good team dynamics, have a positive experience and learn more about teamwork, delegation, and the balance of responsibility. Also, there is the opportunity to produce a working prototype to test the effectiveness of the concept and similar designs, gaining insight on the advancement of technology in education and the use of social technology in the lives of young people. At the same time, there is the risk of unfairly delegating teamwork/being unfairly delegated to, mix-ups, confusion, letting down/being let down, and all of the other negative possibilities in teamwork. Also, there is the risk of gaining irrelevant information from the children that form half of our user base while user testing or interviewing (if these are even possible). How to sort the bad information from the good? There is the risk of incorporating this bad information into the concept.
 
 
-Responses:
+**Responses:**
 
 Positive: Teachers could respond well to a system that helps children behave and incentivises better work. Parents could respond well to a system that teaches their children how to stay safe on social media. Children should respond well to an engaging design that rewards good work. 
 
 Negative: There is the potential for major resistance to the concept of social technology in the classroom, even with the positive goals and effects. It could be seen as a distraction, a waste of resources, a degradation of the station and influence of the teacher in the classroom, and even an invasion of privacy without the correct understanding/context of the system. 
 
 
-Effectiveness Evaluation:
+**Effectiveness Evaluation:**
 
 The design work for project should be generally effective and of a high quality, based on the predominant skills of the team. This includes wireframes, branding, UX design, etc. Any programming should be doable, but may require a concerted team effort in some instances, drawing resources away from other aspects. Leveraging the power of tools like Unity and appropriate plugins may play a large role here. Also, the physical elements of the design may be fairly challenging to prototype, and access to relevant technology may play a role in the efficiency of the process. 
 
