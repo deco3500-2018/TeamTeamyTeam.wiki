@@ -22,10 +22,58 @@ Our system will take design cues from these existing solutions however will look
 ## Plan of Work
 Table 1: Timeline of work breakdown
 
-| Milestone     | Week |
+| Milestone     | Week | Description |
 | ------------- | ------------- |
 | Team Charter  | Content Cell  |
 | Content Cell  | Content Cell  |
+
+
+
+Milestone
+Week
+Description
+Team Charter
+6 
+Deliverable
+Design of interviews 
+6
+Interviews will be targeted towards primary school teachers to find out how collaborative communication technology could be best incorporated into the classroom.
+Proposal Document 
+6 & 7
+Deliverable
+Conducting Interviews
+7
+Conducting the designed interviews by organising with primary schools or contacting known teachers.
+Observations
+8
+Observations focussed on the behaviour of young students in a teaching environment, and their response to teaching techniques.
+Low fidelity prototyping
+8
+Low fidelity paper prototypes created based on  research into the problem space, as well as requirements gathered in interviews and observations. 
+Stand-up
+9
+At this stage, a solid concept should be formed with valid justifications for design decisions. 
+User testing
+9
+User testing conducted with primary school teachers and students to gain feedback on the low fidelity prototypes
+Development
+9 & 10
+Creating a high fidelity prototype based on the feedback from user testing
+Stand up 
+11
+At this stage, we should have a proof of concept prototype ready for evaluation from users.
+User testing
+11
+User testing the proof of concept prototype with teachers and students to evaluate its success.
+Promotional materials
+11 & 12
+Creation of promotional materials for the showcase, including posters, a video and/or website.
+Iterating prototype
+12
+Final changes to the prototype, based on user testing, before showcase. 
+Showcase of final prototype
+13
+Deliverable
 
 ## Team
 
