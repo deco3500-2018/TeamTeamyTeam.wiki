@@ -24,20 +24,15 @@ Table 1: Timeline of work breakdown
 
 | Milestone     | Week          |  Description  |
 | ------------- | ------------- | ------------- |
-| Team Charter  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| Team Charter  | 6  | Deliverable  |
+| Design of interviews  | 6  | Interviews will be targeted towards primary school teachers to find out how collaborative communication technology could be best incorporated into the classroom.  |
 
 
 
-Milestone
-Week
-Description
-Team Charter
-6 
-Deliverable
-Design of interviews 
-6
-Interviews will be targeted towards primary school teachers to find out how collaborative communication technology could be best incorporated into the classroom.
+
+ 
+
+
 Proposal Document 
 6 & 7
 Deliverable
