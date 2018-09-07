@@ -22,9 +22,9 @@ Our system will take design cues from these existing solutions however will look
 ## Plan of Work
 Table 1: Timeline of work breakdown
 
-| First Header  | Second Header |
+| Milestone     | Week |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| Team Charter  | Content Cell  |
 | Content Cell  | Content Cell  |
 
 ## Team
