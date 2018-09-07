@@ -22,7 +22,7 @@ Our system will take design cues from these existing solutions however will look
 ## Plan of Work
 Table 1: Timeline of work breakdown
 
-| Milestone     | Week          |  Description  |
+| Milestone     |    Week          |  Description  |
 | ------------- | ------------- | ------------- |
 | Team Charter  | 6  | Deliverable  |
 | Design of interviews  | 6  | Interviews will be targeted towards primary school teachers to find out how collaborative communication technology could be best incorporated into the classroom.  |
