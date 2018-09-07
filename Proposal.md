@@ -1,10 +1,10 @@
-**Introduction, Domain & Problem Space **
+# Introduction, Domain & Problem Space
 Social media has impacted society heavily with its rapid expansion and integration into daily life. There are currently around 3.196 Billion people registered to some form of social media (Kemp, 2018). Facebook, currently being largest and most heavily used platform has 70% of users logging in daily (Palmer, 2015). Social media has revolutionized the way that we communicate and share our experiences.  However, because it is such a recent development, people are still very unaware of the impact it can have on younger generations. There is a lack of understanding around the permanence of a digital footprint and the overall impact it can have on mental health and safety. Messages, posts and images can be downloaded, saved, forwarded to other people, or uploaded to other sites. Even if the if the content has been deleted or removed, the digital footprint remains, putting users a great risk of cyberbullying and/or influencing a user’s reputation in the future (Chadwick, 2014). It has been found that children (aged 5-12) can be technically clever online, but lack an understanding of the possible implications of their actions, especially regarding issues such as security, privacy settings, predators, abuse, and bullying. Safety issues are a big concern when it comes to youth on social media, especially since it is nearly impossible for most people to be completely anonymous online (Buchanan, 2016). Therefore it is crucial to educate on the immediacy and longevity of digital content. The system being created hopes to motivate change towards a healthier relationship with social media, through educating children on its benefits and risks in a safe, interactive environment.
 
 Our project aims to educate children on appropriate online behaviours through empowering teachers to immerse themselves in their students’ social technologies. Utilising the domain, “Motivating Change”, the team wants to create a collaborative, interactive space that encourages children to have healthy relationships with social media. Our project does this by introducing social media in a controlled environment before the kids have a chance to join widely unmonitored social media platforms. We hope to achieve this with tangible computing and social technologies. This technology will not be designed to be mobile, but rather specific to the classroom, as this will encourage students to understand the importance of having a time and place for social media. Because we are targeting young children, around the ages 7-10, we wanted to combine some tangible elements to encourage interaction. This age range was selected after research established that the usual age range for kids starting to use technology was around 10 to 12 (Longfield, 2018). The platform will allow teachers to monitor the behaviour of the students, who can upload tasks and questions for the class to respond to.
 
 
-**Design Opportunity / Concept **
+# Design Opportunity / Concept
 
 Most social media platforms have a minimum age limit of 13, however, research conducted by the U.K. Children’s Commissioner shows a growing number of children under the age of 13 are using social media, with 3 in 4 children aged 10-12 having their own accounts (Longfield, 2018). As identified in our introduction social media has an impact our daily life, consequently this is influencing our mental well-being. Social media platforms can have both a positive and negative impact on the mental well being of students, it has been proven that healthy interactions with social media consistently result in positive emotional outcomes (Suphan & Mierzejewska, 2015). It has clearly been identified that social media use impacts our well-being, for better or for worse, this reinforces the need for children to learn how to responsibly interact with social media at an early age to foster positive interactions. Our project will address the issues through intervening at an early age motivating change about how we perceive social media through empowering teachers and students to engage in discourse about social media and its impact. 
 
@@ -23,7 +23,7 @@ Our system will take design cues from these existing solutions however will look
 Table 1: Timeline of work breakdown
 
 
-**Team**
+# Team
 
 _Zoe_
 My strongest areas are designing, building physical prototypes and developing and analysing user research. Some of the areas I really struggle in is coding, however if necessary I would be willing to try and help the team with this area. In this subject I hope to developing some of my design and building skills, as well as finding some interesting research about the particular topic we have chosen.
@@ -39,7 +39,7 @@ Much like my team members, I have a strong focus towards User Experience design.
 
 
 
-_SCORE Analysis_
+# SCORE Analysis
 
 Strengths (Team and Concept):
 
@@ -83,7 +83,7 @@ The access to teachers makes that side of the project accessible and researchabl
 Overall, the problem area is engaging and has the potential to be rewarding. The concept itself seems to be appropriate for this area, and integration of the concept into the existing education/classroom system has been identified a serious design consideration. The team is excited about the positive aspects of the project, and the negative aspects have been identified in the SCORE as considerations for moving forwards, and can hopefully be designed for and overcome.
 
 
-_References_
+# References
 
 Argo, T., Lowery, L. (2017) The Effects of Social Media on Adolescent Health and Well-Being. Journal of Adolescent Health V60 (pp. S75-S76) Retrieved from http://www.sciencedirect.com/science/article/pii/S1054139X16307273
 
