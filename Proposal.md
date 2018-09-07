@@ -42,16 +42,20 @@ Table 1: Timeline of work breakdown.
 
 ## Team
 
-_Zoe_
+**_Zoe:_**
+
 My strongest areas are designing, building physical prototypes and developing and analysing user research. Some of the areas I really struggle in is coding, however if necessary I would be willing to try and help the team with this area. In this subject I hope to developing some of my design and building skills, as well as finding some interesting research about the particular topic we have chosen.
 
-_Kate_
+**_Kate:_**
+
 My strengths, in the context of this project, are in user testing, researching and designing. I enjoy, and feel that I’m pretty good at, gaining meaningful information from users and applying that to design iteration. I am also skilled in creating promotional material, such as posters, websites and videos, so can contribute to this aspect of the project. While I do have an understanding of programming, I would consider this my weakness as I’m often limited with what I can create based on my abilities. Through working on the project, I hope to become more skilled at creating a product suited to the needs of the end user. Since I, nor our peers, would not be potential users in this space, I have no biases in how the system is used. I’m hoping to learn from the target users (teachers and primary school students) and work with their needs to create something that is useful to them.
 
-_Max_
+**_Max:_**
+
 My strengths relevant to the project include User Experience design, and graphic design including branding for the system (logo, poster etc.). I’m not super confident in programming languages other than HTML, CSS, and JS, but should be able to learn and handle other languages for the benefit of the project. In this course, I hope to achieve a working prototype for a system that has gone through several design cycles/iterations and fulfills the purpose outlined in the proposal.
 
-_Aiden_
+**_Aiden:_**
+
 Much like my team members, I have a strong focus towards User Experience design. I am a confident communicator which makes user testing and interviewing a strong suit of mine. My critical thinking makes me effective in developing and iterating low fidelity prototypes, I can effectively interrogate user testing results to identify issues in design. I have ample programming skills with majority experience in C# and common HTML stacks, however, lack the finesse required of polished products. I hope to build upon my established design skills adapting from minimalist design to something that will appeal to the younger target audience. I will assist in ensuring that the team is confident with our prototype through encouraging regular discussion enabling our focus to be specified on design insights that drive the project to improve.
 
 
@@ -60,35 +64,35 @@ Much like my team members, I have a strong focus towards User Experience design.
 
 **Strengths (Team and Concept):**
 
-Design Experience: Each member of the team is majoring in either UX Design or Multimedia Design, and is comfortable with a wide range of design tasks and problems. Across the team we have experience with PhysComp and Digital Prototyping courses, which are closely related to the design aspects of Social & Mobile Computing. 
+_Design Experience:_ Each member of the team is majoring in either UX Design or Multimedia Design, and is comfortable with a wide range of design tasks and problems. Across the team we have experience with PhysComp and Digital Prototyping courses, which are closely related to the design aspects of Social & Mobile Computing. 
 
-Familiarity and Attitude: The team is familiar with each other; each of us have successfully worked with each other on both currently active and previously completed projects. We also have a positive attitude towards the course and coursework, and there is a mutual excitement in regards to developing the proposed concept. 
+_Familiarity and Attitude:_ The team is familiar with each other; each of us have successfully worked with each other on both currently active and previously completed projects. We also have a positive attitude towards the course and coursework, and there is a mutual excitement in regards to developing the proposed concept. 
 
-Access: The team has decent access to user groups, and a willingness to organise meetings or interview sessions with teachers (one of the two primary user groups). We also have access to a workshop and tools for any physical construction that may be required. 
+_Access:_ The team has decent access to user groups, and a willingness to organise meetings or interview sessions with teachers (one of the two primary user groups). We also have access to a workshop and tools for any physical construction that may be required. 
 
 
 **Challenges (Team and Concept):**
 
-Restricted Fields: Being all UX or Multimedia designers could also present one of the biggest challenges. The team is relatively weak in regards to programming, and all generally share the same level of skill in this area. This could make programming tasks difficult, and also hard to delegate in terms of skill level. It’s likely that no member will be enthusiastic about these tasks. 
+_Restricted Fields:_ Being all UX or Multimedia designers could also present one of the biggest challenges. The team is relatively weak in regards to programming, and all generally share the same level of skill in this area. This could make programming tasks difficult, and also hard to delegate in terms of skill level. It’s likely that no member will be enthusiastic about these tasks. 
 
-Users: While one of our two user groups are primary school teachers, the other one is the children that would actually be using this technology in the classroom. Interviewing and user testing with children could present big challenges in many ways. Not only is it challenging to keep young children on task and providing valuable feedback/information, but organising user testing with children in the classroom could be almost impossible as parental consent would be required and class would be disrupted even for a fast testing session. 
+_Users:_ While one of our two user groups are primary school teachers, the other one is the children that would actually be using this technology in the classroom. Interviewing and user testing with children could present big challenges in many ways. Not only is it challenging to keep young children on task and providing valuable feedback/information, but organising user testing with children in the classroom could be almost impossible as parental consent would be required and class would be disrupted even for a fast testing session. 
 
-Resistance to Concept: We’re aware that despite the positive outcomes that we’re hoping to achieve with this proposal, there is the potential for resistance to the core concept of “social media/technology in the classroom”. 
+_Resistance to Concept:_ We’re aware that despite the positive outcomes that we’re hoping to achieve with this proposal, there is the potential for resistance to the core concept of “social media/technology in the classroom”. 
 
-Concept: There are certain challenging elements of the concept that could prove difficult to solve. This includes the physicality of the system (do we limit the proposal to classrooms with iPads? Do we limit the system to one central device?), and striking the balance between using the system to incentivise classwork and using the system so much that it becomes distracting/the sole focus of the classwork. 
+_Concept:_ There are certain challenging elements of the concept that could prove difficult to solve. This includes the physicality of the system (do we limit the proposal to classrooms with iPads? Do we limit the system to one central device?), and striking the balance between using the system to incentivize classwork and using the system so much that it becomes distracting/the sole focus of the classwork. 
 
 **Options (Opportunities and Risks):**
 
-Concept: With the concept, there is a great opportunity to heavily incentivise effective learning and quality classwork in a way that the young students of today understand and respond to. We can also design a system that prepares children for the inevitability of social media, teaching them how to use it correctly and safely. While there is the potential for very positive outcomes from the concept, there is also the risk of designing something non-beneficial. The system design has to be just right; if it’s too engaging then it becomes a distraction and negates the influence of the teacher and the purpose of the system. However, too “educational” or unengaging and children may not even want to interact with the system, again negating the purpose of the system.
+_Concept:_ With the concept, there is a great opportunity to heavily incentivize effective learning and quality classwork in a way that the young students of today understand and respond to. We can also design a system that prepares children for the inevitability of social media, teaching them how to use it correctly and safely. While there is the potential for very positive outcomes from the concept, there is also the risk of designing something non-beneficial. The system design has to be just right; if it’s too engaging then it becomes a distraction and negates the influence of the teacher and the purpose of the system. However, too “educational” or un-engaging and children may not even want to interact with the system, again negating the purpose of the system.
 
-Workload/Approach/Team: There is the opportunity to reinforce good team dynamics, have a positive experience and learn more about teamwork, delegation, and the balance of responsibility. Also, there is the opportunity to produce a working prototype to test the effectiveness of the concept and similar designs, gaining insight on the advancement of technology in education and the use of social technology in the lives of young people. At the same time, there is the risk of unfairly delegating teamwork/being unfairly delegated to, mix-ups, confusion, letting down/being let down, and all of the other negative possibilities in teamwork. Also, there is the risk of gaining irrelevant information from the children that form half of our user base while user testing or interviewing (if these are even possible). How to sort the bad information from the good? There is the risk of incorporating this bad information into the concept.
+_Workload/Approach/Team:_ There is the opportunity to reinforce good team dynamics, have a positive experience and learn more about teamwork, delegation, and the balance of responsibility. Also, there is the opportunity to produce a working prototype to test the effectiveness of the concept and similar designs, gaining insight on the advancement of technology in education and the use of social technology in the lives of young people. At the same time, there is the risk of unfairly delegating teamwork/being unfairly delegated to, mix-ups, confusion, letting down/being let down, and all of the other negative possibilities in teamwork. Also, there is the risk of gaining irrelevant information from the children that form half of our user base while user testing or interviewing (if these are even possible). How to sort the bad information from the good? There is the risk of incorporating this bad information into the concept.
 
 
 **Responses:**
 
-Positive: Teachers could respond well to a system that helps children behave and incentivises better work. Parents could respond well to a system that teaches their children how to stay safe on social media. Children should respond well to an engaging design that rewards good work. 
+_Positive:_ Teachers could respond well to a system that helps children behave and incentivises better work. Parents could respond well to a system that teaches their children how to stay safe on social media. Children should respond well to an engaging design that rewards good work. 
 
-Negative: There is the potential for major resistance to the concept of social technology in the classroom, even with the positive goals and effects. It could be seen as a distraction, a waste of resources, a degradation of the station and influence of the teacher in the classroom, and even an invasion of privacy without the correct understanding/context of the system. 
+_Negative:_ There is the potential for major resistance to the concept of social technology in the classroom, even with the positive goals and effects. It could be seen as a distraction, a waste of resources, a degradation of the station and influence of the teacher in the classroom, and even an invasion of privacy without the correct understanding/context of the system. 
 
 
 **Effectiveness Evaluation:**
