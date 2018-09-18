@@ -1,32 +1,32 @@
 ## Teachers:
 
 Q1. What age group do you teach?
-prep - three
+1. prep - three
 
 Q2. What teaching methods do you find most effective for this age group? For e.g. interactive learning, presentations, worksheets. 
-interactive, hands on learning
+1. interactive, hands on learning
 
 Q3. What kind of technology do you use in the classroom? 
-interactive boards (smart boards), individual computers and iPads, programable robots, 
+1. interactive boards (smart boards), individual computers and iPads, programable robots, 
 
 Q4. In general, how savvy are your students with this technology?
-more confident then they are competent 
+1. more confident then they are competent 
 
 Q5. What age do you think kids are getting involved with social media? Do you think they should be? 
 from 8 up - more instagram
-no don’t know the risk and how to use it sensibly harm to selves or others
+1. no don’t know the risk and how to use it sensibly harm to selves or others
 
 Q6. To what extent are your students involved with social media, to your knowledge?
-limited - not going to talk to me about it
+1. limited - not going to talk to me about it
 
 Q7. How would you feel about teaching your students how to use social media?
-fine with basic, but to do it properly need someone more qualified 
+1. fine with basic, but to do it properly need someone more qualified 
 
 Q8. Do you have a social media account? 
-yes - facebook, instagram
+1. yes - facebook, instagram
 
 Q9. Do you know the importance of staying safe online?
-yes very important in terms of the different people online e.g. predators and their own safety
+1. yes very important in terms of the different people online e.g. predators and their own safety
 
 
 ## General public:
