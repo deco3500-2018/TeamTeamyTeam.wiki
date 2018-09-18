@@ -1,0 +1,12 @@
+# Initial Interface Design 
+
+The group got together and discussed how each interface design would look. The team established that there are three main interfaces the teachers, the students and the publics. The teacher will be able to control the other two interfaces and approve students comments from their interface. Below are some of the whiteboard designs. 
+
+![](https://i.imgur.com/ccfHrZq.jpg)
+![](https://i.imgur.com/7IzFZcb.jpg)
+
+# Rough Wireframe Design 
+After the interfaces were established, a series of rough wireframes were created based on initial designs.
+
+## Teacher's View 
+![](https://i.imgur.com/a1AMVwV.png)
