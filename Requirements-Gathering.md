@@ -1,0 +1,75 @@
+Teachers:
+Q1. What age group do you teach?
+prep - three
+
+Q2. What teaching methods do you find most effective for this age group? For e.g. interactive learning, presentations, worksheets. 
+interactive, hands on learning
+
+Q3. What kind of technology do you use in the classroom? 
+interactive boards (smart boards), individual computers and iPads, programable robots, 
+
+Q4. In general, how savvy are your students with this technology?
+more confident then they are competent 
+
+Q5. What age do you think kids are getting involved with social media? Do you think they should be? 
+from 8 up - more instagram
+no don’t know the risk and how to use it sensibly harm to selves or others
+
+Q6. To what extent are your students involved with social media, to your knowledge?
+limited - not going to talk to me about it
+
+Q7. How would you feel about teaching your students how to use social media?
+fine with basic, but to do it properly need someone more qualified 
+
+Q8. Do you have a social media account? 
+yes - facebook, instagram
+
+Q9. Do you know the importance of staying safe online?
+yes very important in terms of the different people online e.g. predators and their own safety
+
+
+General public:
+
+Q1. What age did you start engaging with social media? What platforms?
+1. 13 facebook 
+2. 15/16 facebook
+3. 12 facebook 
+4. 11 facebook
+5. 17 facebook
+
+
+Q2. What were you told about social media during school? How was this information delivered and was it effective?
+1. Heap in grade 10-12: police, scare tactics, looking up people in the class to demonstrate the danger of public profiles. Effective? Reasonably for them, but wasn't really an active user of social media anyway
+Primary school was basic talk but cant remember it (healthy harold?) 
+
+2. Sexting education in high school, presentation (fear mongering), not a lot of kids in the class took on the advice 
+
+3. Videos of cyberbullying, short film - wasn’t very realistic so wasn’t effective, nothing in primary school
+
+4. Presentations, unrealistic fear mongering ,weren’t very effective.
+
+5. Nothing was taught about social media in primary school or high school
+
+2.b Follow up question: no one was ever educated about the benefits of social media
+
+Q3. What teaching methods did you find most effective during your schooling? For e.g. interactive learning, presentations, worksheets. 
+1. Scare tactics, interactive learning technology were more effective than presentations
+2. All good, as long as there’s a passion there
+3. Demonstrations, passionate teachers
+4. Encouragement to be creative
+5. Demonstrations, real life experience
+
+Q4. What age do you think kids are getting involved with social media? Do you think they should be? 
+1. 8, shouldn't be because of safety and privacy
+2. 13, thinks it should be 16 because some resemblance of self
+3. 12, yeah fine as long as they’re educated, they’re going to do it anyway, social exclusion
+4. 8, why not integrated into how people socialise
+5. 8, no too young, don’t know about privacy, pedophiles
+
+Q5. How do you think children should be introduced to social media?
+1. Safer situation where it won’t impact them in the future
+2. Educate on the importance of it and psychological effects
+3. Learn through experience 
+4. Gradually introduced at a young age to make it more approachable in the future, with a better understanding of how to use it
+5. Parents should guide their children on the appropriate behaviour of social media
+
