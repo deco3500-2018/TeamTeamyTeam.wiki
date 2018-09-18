@@ -6,3 +6,4 @@
 ![News feed](https://i.pinimg.com/originals/09/85/e3/0985e38f5b57c9ecd6bfded665da9a1c.jpg)
 ![Notice Board](https://www.pepsell.com/assets/user_products/2017/Aug/1493_file_599588b31f186.jpg)
 ![kids drawings](http://debbiehodge.com/home/wp-content/uploads/2011/03/MyUncleJimmy_hires_PattieKnox.jpg)
+![scanner](https://brightprints.com.au/wp-content/uploads/2018/03/Hardware-Epson-V19-Scanner-B11B231501_1-3.jpg)
