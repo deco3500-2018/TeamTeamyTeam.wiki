@@ -1,4 +1,5 @@
-Teachers:
+## Teachers:
+
 Q1. What age group do you teach?
 prep - three
 
@@ -28,7 +29,7 @@ Q9. Do you know the importance of staying safe online?
 yes very important in terms of the different people online e.g. predators and their own safety
 
 
-General public:
+## General public:
 
 Q1. What age did you start engaging with social media? What platforms?
 1. 13 facebook 
