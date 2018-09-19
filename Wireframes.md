@@ -8,5 +8,5 @@ The group got together and discussed how each interface design would look. The t
 # Rough Wireframe Design 
 After the interfaces were established, a series of rough wireframes were created based on initial designs.
 
-## Teacher's View 
-![](https://i.imgur.com/a1AMVwV.png)
+## Rough Wireframes
+![](https://i.imgur.com/1xsBMjv.png)
