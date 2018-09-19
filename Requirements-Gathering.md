@@ -2,31 +2,41 @@
 
 Q1. What age group do you teach?
 1. prep - three
+2. 10-11 year olds (Grade 5)
 
 Q2. What teaching methods do you find most effective for this age group? For e.g. interactive learning, presentations, worksheets. 
 1. interactive, hands on learning
+2. projects, collaborative tasks
 
 Q3. What kind of technology do you use in the classroom? 
-1. interactive boards (smart boards), individual computers and iPads, programable robots, 
+1. interactive boards (smart boards), individual computers and iPads, programable robots
+2. Macbook, Hapara, Google Suite Apps, Powerschool Learning, Apple TV, Universe Sandbox, Kahn Academy, Youtube, Thunkable, Pages
 
 Q4. In general, how savvy are your students with this technology?
 1. more confident then they are competent 
+2. They know how to use many applications, create shared docs, slide show presentations, documentaries w/iMovie, connect via Social Media, games. They are less savy when it comes to digital citizenship, building a digital footprint, etc.
 
 Q5. What age do you think kids are getting involved with social media? Do you think they should be? 
 from 8 up - more instagram
 1. no don’t know the risk and how to use it sensibly harm to selves or others
+2. Many social media apps indicate that you need to be 13 to have an account. Many 10-11 year olds have account to social media either with or without parental permissions, I don't think they need to be using social media individually at this age, having a family account, while not popular with kids, would scaffold their learning as a social media user
 
 Q6. To what extent are your students involved with social media, to your knowledge?
 1. limited - not going to talk to me about it
+2. See above. I don't have numbers. We have had a student create a profile using someone else's picture, pretend to be that student and go on to damage that student's reputation in Grade 5. Others don't use it all as they don't have parental permission.
 
 Q7. How would you feel about teaching your students how to use social media?
 1. fine with basic, but to do it properly need someone more qualified 
+2. Valuable
 
 Q8. Do you have a social media account? 
 1. yes - facebook, instagram
+2. yes
 
 Q9. Do you know the importance of staying safe online?
 1. yes very important in terms of the different people online e.g. predators and their own safety
+2. personally? yes
+
 
 
 ## General public:
