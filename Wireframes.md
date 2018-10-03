@@ -10,3 +10,7 @@ After the interfaces were established, a series of rough wireframes were created
 
 ## Rough Wireframes
 ![](https://i.imgur.com/1xsBMjv.png)
+
+# Secondary Wireframes 
+## Teacher's View 
+The rough wireframes established the general layout of the webpage. After establishing this, more of the functional aspects were designed to create a plan.  
