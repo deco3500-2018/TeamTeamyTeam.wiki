@@ -13,4 +13,12 @@ After the interfaces were established, a series of rough wireframes were created
 
 # Secondary Wireframes 
 ## Teacher's View 
-The rough wireframes established the general layout of the webpage. After establishing this, more of the functional aspects were designed to create a plan.  
+The rough wireframes established the general layout of the webpage. After this, more of the functional aspects were designed to create a prototype that the group could develop a user testing plan around. 
+### General Page 
+![](https://i.imgur.com/BF19wCk.jpg)
+### Subject Page
+![](https://i.imgur.com/ADxzRu2.jpg)
+### Create a Subject
+![](https://i.imgur.com/8d6yvDC.jpg)
+### New Subject Tab
+![](https://i.imgur.com/74NisQZ.jpg)
