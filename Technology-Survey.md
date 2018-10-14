@@ -1,3 +1,7 @@
+## Unity vs. HTML/CSS/JavaScript
+Unity was explored as a platform that could assist with text recognition and barcode scanning...
+
+## Twitter Feed as Database vs. Hardcoded Posts
 Instead of using a database to store posts, it was suggested to us to use a Twitter feed to being able to create posts and display them on our application. This was explored and can be seen in Figures 1 and 2 below. 
 ![figure 1](https://i.imgur.com/fuFqmP7.png)
 Figure 1: Twitter feed disguised as posts on DigiLit.
