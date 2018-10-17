@@ -24,28 +24,28 @@ Put observations here!
 
 ### Additional Questions: 
 **1. What are your beliefs on utilizing social media?**
-General comments:
+*General comments:
 
 **2. What are beliefs on children utilizing social media?**
-General comments:
+*General comments:
 
 **3. In what ways does this application reflect social media? In what ways does it not?**
-General comments:
+*General comments:
 
 **4. How do you think kids would interact with this application?**
-General comments: 
+*General comments: 
 
 **5. What do you think is the importance of the teacher being able to turn off reviewing children's posts?**
-General comments:
+*General comments:
 
 **6. Do you think this teaches the positive and negative effects around social media? How?**
-General comments:
+*General comments:
 
 **7. In what ways would you use DigiLit in your classroom?**
-General comments:
+*General comments:
 
 **8. How would you improve the application?**
-General comments:
+*General comments:
 
 ## Summary/Analysis
 
