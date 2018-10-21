@@ -29,3 +29,5 @@ Changes made:
 - handwriting may be messy and therefore not recognised, however this is intentional in the design as it would improve the children's handwriting skills
 
 ## Future Considerations
+- Adding comments to posts
+- 
