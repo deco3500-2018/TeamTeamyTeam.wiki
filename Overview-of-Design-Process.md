@@ -4,6 +4,7 @@
 
 # Prototype 
 ## Prototype Link 
+To view the completed final prototype click [here.](https://deco3500-2018.github.io/TeamTeamyTeam/index.html)
 
 ## Instructions of Use 
 ### Student's Instructions: 
