@@ -18,7 +18,6 @@
 
 # Summary
 ## Problem Space  
-* what is the problem space and how did you address it?
 The problem space established by the group was teaching teacher's to education students around being responsible online. Digilit does this with the target audience of kids from 7-11, this age has been established because of research conducted that said kids usually discover social media around the age of 12. Our project hopes to establish responsible interactions on social media before the students have the chance to access it for themselves. It does this by allowing students to post to a forum like website, it allows the kids to speak their minds in a safe learning environment. 
 
 # Process 
