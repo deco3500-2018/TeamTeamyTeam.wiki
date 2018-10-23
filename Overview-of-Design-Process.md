@@ -10,6 +10,21 @@ relevant theory.
 * Aim for no more than 1,000 words plus images. References not included in count.
 Reference in any style, but be consistent.
 
+## Conference Poster & Promotional Material 
+### Poster 
+### Leaflets 
+
+## Prototype 
+### Prototype Link 
+### Instructions of Use 
+
+## Summary 
+* what is the problem space and how did you address it?
+
+# Process 
+* how did you tackle this problem? Use images and extended captions to
+explain the design process and how your ideas evolved. Mention any limitations and
+relevant theory.
 ## Requirements Gathering and Research
 Theme/domain
 A summary of the domain and problem space can be seen in the [proposal document.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Proposal)
@@ -42,4 +57,6 @@ Changes made:
 
 ## Future Considerations
 - Adding comments to posts
-- 
+
+## Distribution of Work 
+* Include a list of who did what in the project.
