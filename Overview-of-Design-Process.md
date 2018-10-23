@@ -37,7 +37,9 @@ UML
 ## A/B Testing UI wireframes
 Two wireframes were tested to decide on the best interface for DigiLit. The following wireframes were used for the testing session:
 
-Option A - ![Option A](https://imgur.com/UstQjEL)
+Option A 
+![](https://imgur.com/UstQjEL.jpg)
+Option B
 ![](https://imgur.com/02QpcQj.jpg)
 
 From A/B testing, it was discovered that option B was the preferred interface, however aspects of option A were incorporated into the design, such as the coloured tabs and the logo. 
