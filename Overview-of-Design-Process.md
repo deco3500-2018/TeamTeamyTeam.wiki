@@ -1,3 +1,15 @@
+### SETUP SUGGESTED ON ASSESSMENT SHEET 
+* Conference poster & Promotional Material: link to this up front so we see it first;
+*  Link to the prototype, and instructions for how to deploy and use it, including any
+Login credentials;
+* Summary: what is the problem space and how did you address it?
+* Process: how did you tackle this problem? Use images and extended captions to
+explain the design process and how your ideas evolved. Mention any limitations and
+relevant theory.
+* Include a list of who did what in the project.
+* Aim for no more than 1,000 words plus images. References not included in count.
+Reference in any style, but be consistent.
+
 ## Requirements Gathering and Research
 Theme/domain
 A summary of the domain and problem space can be seen in the [proposal document.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Proposal)
