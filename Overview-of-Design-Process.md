@@ -16,9 +16,21 @@ Reference in any style, but be consistent.
 
 # Prototype 
 ## Prototype Link 
-## Instructions of Use 
 
-# Summary 
+
+## Instructions of Use 
+### Student's Instructions: 
+1. Write/Pick a message in response to the question presented on the screen. 
+2. Insert the message into the scanner. 
+3. Agree to uploading to the message to Digilit. 
+4. Interact with other students messages by liking comments on the second larger screen. 
+### Teacher's Instructions: 
+1. Read through, like posts and interact on the laptop screen. 
+2. Turn on approval mode, where the user can approve or decline messages uploaded to Digilit. 
+3. Add new subjects or topics that student's can respond to. 
+
+# Summary
+## Problem Space  
 * what is the problem space and how did you address it?
 
 # Process 
@@ -80,5 +92,4 @@ Changes made:
 - Developing original prototype for User Testing (Round 1) 
 
 ### Aiden Taylor 
-- Conducting User Testing 
 - Coding the Prototype 
