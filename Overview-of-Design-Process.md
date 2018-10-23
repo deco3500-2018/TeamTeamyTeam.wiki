@@ -10,15 +10,15 @@ relevant theory.
 * Aim for no more than 1,000 words plus images. References not included in count.
 Reference in any style, but be consistent.
 
-## Conference Poster & Promotional Material 
-### Poster 
-### Leaflets 
+# Conference Poster & Promotional Material 
+## Poster 
+## Leaflets 
 
-## Prototype 
-### Prototype Link 
-### Instructions of Use 
+# Prototype 
+## Prototype Link 
+## Instructions of Use 
 
-## Summary 
+# Summary 
 * what is the problem space and how did you address it?
 
 # Process 
@@ -58,5 +58,5 @@ Changes made:
 ## Future Considerations
 - Adding comments to posts
 
-## Distribution of Work 
+# Distribution of Work 
 * Include a list of who did what in the project.
