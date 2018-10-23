@@ -77,12 +77,14 @@ Changes made:
 - Construction of physical prototype ("the scanner") 
 - Conducting and Summarizing User Testing Research 
 - Content for Poster and Promo materials 
+- Proposal/Team Charter Documentation 
 
 ### Kate Edwards 
 - Conducting User Testing 
 - Gathering Requirements 
 - Coding the Prototype 
 - Developing secondary prototype for User Testing (Round 2) 
+- Proposal/Team Charter Documentation 
 
 ### Max Cartwright 
 - Basic Design Elements (mock-ups and wire frames) 
@@ -90,6 +92,8 @@ Changes made:
 - Content for Poster and Promo materials 
 - Documentation on Wiki 
 - Developing original prototype for User Testing (Round 1) 
+- Proposal/Team Charter Documentation 
 
 ### Aiden Taylor 
 - Coding the Prototype 
+- Proposal/Team Charter Documentation 
