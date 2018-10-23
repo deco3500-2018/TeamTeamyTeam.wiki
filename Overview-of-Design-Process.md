@@ -1,22 +1,9 @@
-### SETUP SUGGESTED ON ASSESSMENT SHEET 
-* Conference poster & Promotional Material: link to this up front so we see it first;
-*  Link to the prototype, and instructions for how to deploy and use it, including any
-Login credentials;
-* Summary: what is the problem space and how did you address it?
-* Process: how did you tackle this problem? Use images and extended captions to
-explain the design process and how your ideas evolved. Mention any limitations and
-relevant theory.
-* Include a list of who did what in the project.
-* Aim for no more than 1,000 words plus images. References not included in count.
-Reference in any style, but be consistent.
-
 # Conference Poster & Promotional Material 
 ## Poster 
 ## Leaflets 
 
 # Prototype 
 ## Prototype Link 
-
 
 ## Instructions of Use 
 ### Student's Instructions: 
@@ -32,6 +19,7 @@ Reference in any style, but be consistent.
 # Summary
 ## Problem Space  
 * what is the problem space and how did you address it?
+The problem space established by the group was teaching teacher's to education students around being responsible online. Digilit does this with the target audience of kids from 7-11, this age has been established because of research conducted that said kids usually discover social media around the age of 12. Our project hopes to establish responsible interactions on social media before the students have the chance to access it for themselves. It does this by allowing students to post to a forum like website, it allows the kids to speak their minds in a safe learning environment. 
 
 # Process 
 * how did you tackle this problem? Use images and extended captions to
