@@ -59,4 +59,26 @@ Changes made:
 - Adding comments to posts
 
 # Distribution of Work 
-* Include a list of who did what in the project.
+###  Zoe Arnold 
+- Documentation on Wiki
+- Basic design elements (mock-ups and wireframes) 
+- Construction of physical prototype ("the scanner") 
+- Conducting and Summarizing User Testing Research 
+- Content for Poster and Promo materials 
+
+### Kate Edwards 
+- Conducting User Testing 
+- Gathering Requirements 
+- Coding the Prototype 
+- Developing secondary prototype for User Testing (Round 2) 
+
+### Max Cartwright 
+- Basic Design Elements (mock-ups and wire frames) 
+- Designing Poster and Promo materials 
+- Content for Poster and Promo materials 
+- Documentation on Wiki 
+- Developing original prototype for User Testing (Round 1) 
+
+### Aiden Taylor 
+- Conducting User Testing 
+- Coding the Prototype 
