@@ -1,6 +1,6 @@
 # Conference Poster & Promotional Material 
 ## Poster 
-## Leaflets 
+## Brochure 
 
 # Prototype 
 ## Prototype Link 
@@ -63,7 +63,7 @@ Changes made:
 # Distribution of Work 
 ###  Zoe Arnold 
 - Documentation on Wiki
-- Basic design elements (mock-ups and wireframes) 
+- Basic design elements (logo/mock-ups/wireframes) 
 - Construction of physical prototype ("the scanner") 
 - Conducting and Summarizing User Testing Research 
 - Content for Poster and Promo materials 
