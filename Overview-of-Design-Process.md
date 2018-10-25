@@ -21,9 +21,10 @@ To view the completed final prototype click [here.](https://deco3500-2018.github
 ### For the Prototype:
 1. Press 1, 2, 3, 4, and/or 5 on the keyboard to bring up the "confirm post" popup on the far right side. 
 2. Click ok to submit the post(s).
-3. a) Approve the post with the green tick on the teacher's view (far left side) to move the post to the public screen (screen on the right). 
-3. b) Decline the post with the red cross and enter a message saying why the post was deleted. This will send a form to an email address. 
-3. c) Toggle the review switch to move all posts in the teacher's view to the public display board.
+3. 
+1. 1. a) Approve the post with the green tick on the teacher's view (far left side) to move the post to the public screen (screen 1. 1. on the right). 
+1. 1. b) Decline the post with the red cross and enter a message saying why the post was deleted. This will send a form to an email address. 
+1. 1. c) Toggle the review switch to move all posts in the teacher's view to the public display board.
 4. Interact with posts by pressing the star button. 
 5. Navigate the tabs and input a question relevant to that class. 
 
