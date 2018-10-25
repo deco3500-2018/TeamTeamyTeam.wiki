@@ -42,10 +42,13 @@ Two wireframes were tested to decide on the best interface for DigiLit. The foll
 **Option B**
 ![](https://imgur.com/02QpcQj.jpg)
 
-From A/B testing, it was discovered that option B was the preferred interface, however aspects of option A were incorporated into the design, such as the coloured tabs and the logo. 
+From A/B testing, it was discovered that option B was the preferred interface, however aspects of option A were incorporated into the design, such as the coloured tabs and the logo. The settings icon and account icon were also included in the design so that the teacher could change the settings, manage the students' barcodes, edit their names, flag, or delete a user. 
 
 ## Low Fidelity Digital Prototype
+The low fidelity prototype was created in marvel and can be seen here: https://marvelapp.com/35fbb83 
 The questions asked and general results from the user testing session can be found [here.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/User-Testing-(Round-1)) The raw results can be found [here.](https://docs.google.com/document/d/1hVC5qEUjFjoF1z6XcBO2tKfT9ZOR1PH0rnFqXaS_J_E/edit?usp=sharing)
+The main insight gained form this user testing session was to make the system more educational on how to use social media through incorporating more elements that emulate social media. To better represent the public nature of content posted on social media, a public screen was incorporated into the design that would present the top comments from the general forum to the entire school. All students from every grade could then star comments to show how many people a post can reach. Even if the star button was spammed by one user, this would still be a representation of the potential virality of content and the loss of control once it is submitted.    
+To make the system more educational and provide the students with feedback, a input field for comments and feedback was incorporated when a teacher decides to delete a comment. This would hopefully allow students to gain an understanding of what is appropriate to post. The teacher being able to delete comments was critiqued as this doesn't accurately represent social media. However, as this system is aimed at training children on how to appropriately use social media, we believe this is an important feature for students to understand what is appropriate. However, this feedback did 
 Changes made:
 - third public screen to represent the public nature of social media
 - more feedback through email being sent when deleting, badges
@@ -85,5 +88,4 @@ Changes made:
 - Proposal/Team Charter Documentation 
 
 ### Aiden Taylor 
-- Coding the Prototype 
 - Proposal/Team Charter Documentation 
