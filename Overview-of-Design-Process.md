@@ -1,4 +1,4 @@
-**Max 1000 words**
+**Maximum 1000 words**
 # Conference Poster & Promotional Material 
 ## Poster 
 ## Brochure 
