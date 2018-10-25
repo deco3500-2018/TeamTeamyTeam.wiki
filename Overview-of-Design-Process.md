@@ -23,8 +23,8 @@ To view the completed final prototype click [here.](https://deco3500-2018.github
 2. Click ok to submit the post(s).
 3. Once posts are in the teacher's approval screen (far left side):
 * Approve the post with the green tick on the teacher's view (far left side) to move the post to the public screen (screen on the right) or...
-* ...Decline the post with the red cross and enter a message saying why the post was deleted. This will send a form to an email address or...
-* ...Toggle the review switch to move all posts in the teacher's view to the public display board.
+* Decline the post with the red cross and enter a message saying why the post was deleted. This will send a form to an email address or...
+* Toggle the review switch to move all posts in the teacher's view to the public display board.
 * Interact with posts by pressing the star button.
 * Navigate the tabs and input a question relevant to that class. 
 
@@ -69,6 +69,7 @@ The high fidelity prototype was created in HTML, CSS and JavaScript. The user te
 ## Showcase
 
 ## Limitations
+The main limitations for this project were accessing the target users and time constraints. User testing had to mostly be done with the general public rather than the intended users of teachers and students. Feedback was received from two people who would have a real life application for this project, and while this feedback was very valuable, it would have been favourable to have more testing sessions with the intended users. The time constraints also meant the project had to be hardcoded and therefore not have the amount of interaction we would have liked. The prototype, however, was definitely sufficient for demonstrating how the system would work.   
 
 ## Future Considerations
 - Adding comments to posts
