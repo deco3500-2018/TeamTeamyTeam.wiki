@@ -68,6 +68,8 @@ The high fidelity prototype was created in HTML, CSS and JavaScript. The user te
 
 ## Showcase
 
+## Limitations
+
 ## Future Considerations
 - Adding comments to posts
 
