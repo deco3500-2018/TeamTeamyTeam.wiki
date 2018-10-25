@@ -60,8 +60,8 @@ The low fidelity prototype was created in marvel and can be seen here: https://m
 The questions asked, general results, and changes implemented from the user testing session can be found [here.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/User-Testing-(Round-1)) The raw results can be found [here](https://docs.google.com/document/d/1hVC5qEUjFjoF1z6XcBO2tKfT9ZOR1PH0rnFqXaS_J_E/edit?usp=sharing) (access will need to be granted.)
 
 ## High Fidelity Digital Prototype
-The high fidelity prototype was created in HTML, CSS and JavaScript. The user testing tasks, questions and general responses can be seen [here.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/User-Testing-(Round-2)) All the responses can be seen [https://docs.google.com/document/d/1oAo_hn9FGCnARkhcrrVgRACuSmlzmkXokoOAsCoI0ao/edit?usp=sharing](here) (access will need to be granted.)
-
+The high fidelity prototype was created in HTML, CSS and JavaScript. The user testing tasks, questions and general responses can be seen [here.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/User-Testing-(Round-2)) All the responses can be seen [here.][https://docs.google.com/document/d/1oAo_hn9FGCnARkhcrrVgRACuSmlzmkXokoOAsCoI0ao/edit?usp=sharing] (access will need to be granted.)
+![high fidelity prototype](https://imgur.com/a/lZXyNXO.png)
 - Delete was changed to submit
 - picture posts for younger children
 - handwriting may be messy and therefore not recognised, however this is intentional in the design as it would improve the children's handwriting skills
