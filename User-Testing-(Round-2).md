@@ -4,7 +4,7 @@
 ### Prototype Tasks
 * **Task 1:** Review the posts and approve those you think are appropriate to be displayed in the classroom and on a public board in the school.
 * **Task 2:** Reject inappropriate comments and provide a message, if you wish, of why it was rejected. 
-* **Task 3:** Either create a new tab for a class and assign a question OR assign the following question to the maths class: “What is 40 x 52?”
+* **Task 3:** Assign the following question to the maths class: “What is 40 x 52?”
 * **Task 4:** Turn off review posts.
 * **Task 5:** Delete any inappropriate posts.
 
