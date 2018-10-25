@@ -7,15 +7,27 @@
 To view the completed final prototype click [here.](https://deco3500-2018.github.io/TeamTeamyTeam/index.html)
 
 ## Instructions of Use 
+
 ### Student's Instructions: 
 1. Write/Pick a message in response to the question presented on the screen. 
 2. Insert the message into the scanner. 
-3. Agree to uploading to the message to Digilit. 
-4. Interact with other students messages by liking comments on the second larger screen. 
+3. Agree to uploading the message to Digilit. 
+4. Interact with other students messages by starring posts on the public display screen. 
 ### Teacher's Instructions: 
 1. Read through, like posts and interact on the laptop screen. 
 2. Turn on approval mode, where the user can approve or decline messages uploaded to Digilit. 
 3. Add new subjects or topics that student's can respond to. 
+
+### For the Prototype:
+1. Press 1, 2, 3, 4, and/or 5 on the keyboard to bring up the "confirm post" popup on the far right side. 
+2. Click ok to submit the post(s).
+3.a Approve the post with the green tick on the teacher's view (far left side) to move the post to the public screen (screen on the right). 
+or
+3.b Decline the post with the red cross and enter a message saying why the post was deleted. This will send a form to an email address. 
+or 
+3.c Toggle the review switch to move all posts in the teacher's view to the public display board.
+4. Interact with posts by pressing the star button. 
+5. Navigate the tabs and input a question relevant to that class. 
 
 # Summary
 ## Problem Space  
@@ -46,9 +58,11 @@ From A/B testing, it was discovered that option B was the preferred interface, h
 
 ## Low Fidelity Digital Prototype
 The low fidelity prototype was created in marvel and can be seen here: https://marvelapp.com/35fbb83 
-The questions asked, general results, and changes implemented from the user testing session can be found [here.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/User-Testing-(Round-1)) The raw results can be found [here.](https://docs.google.com/document/d/1hVC5qEUjFjoF1z6XcBO2tKfT9ZOR1PH0rnFqXaS_J_E/edit?usp=sharing)
+The questions asked, general results, and changes implemented from the user testing session can be found [here.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/User-Testing-(Round-1)) The raw results can be found [here](https://docs.google.com/document/d/1hVC5qEUjFjoF1z6XcBO2tKfT9ZOR1PH0rnFqXaS_J_E/edit?usp=sharing) (access will need to be granted.)
 
 ## High Fidelity Digital Prototype
+The high fidelity prototype was created in HTML, CSS and JavaScript. The user testing tasks, questions and general responses can be seen [here.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/User-Testing-(Round-2)) All the responses can be seen [https://docs.google.com/document/d/1oAo_hn9FGCnARkhcrrVgRACuSmlzmkXokoOAsCoI0ao/edit?usp=sharing](here) (access will need to be granted.)
+
 - Delete was changed to submit
 - picture posts for younger children
 - handwriting may be messy and therefore not recognised, however this is intentional in the design as it would improve the children's handwriting skills
