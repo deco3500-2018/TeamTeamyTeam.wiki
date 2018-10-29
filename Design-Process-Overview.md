@@ -73,15 +73,18 @@ The high fidelity prototype was created in HTML, CSS and JavaScript. The user te
 ## Showcase
 **Showcase setup**
 ![](https://i.imgur.com/hdUzi4S.jpg)
-While the showcase was a time to show off the work TeamTeamyTeam had put into DigiLit over the semester, it was also an opportune time to gather one last round of user feedback. While no strict testing process was followed, most users interacted with the system in the intended way (Steps 1 - 4). Overall, feedback was very positive and served to reinforce the changes made to the system based on previous user requirements. Importantly, we gained feedback from a Research and Schools Outreach Officer, who gave us the first-hand classroom insight that we'd struggled to test on during the semester. 
+
+While the showcase was a time to show off the work TeamTeamyTeam had put into DigiLit over the semester, it was also an opportune time to gather one last round of user feedback. While no strict testing process was followed, most users interacted with the system in the intended way (Steps 1 - 4 shown above). Overall, feedback was very positive and served to reinforce the changes made to the system based on previous user requirements. Importantly, we gained feedback from a Research and Schools Outreach Officer, who gave us the first-hand classroom insight that we'd struggled to test on during the semester, and praised the safe-space/social media training wheels elements of the design. While there was no negative feedback towards the design, testers gave us various factors to consider including analysing the real-world effects of specific DigiLit interactions on a larger scale, and considering the implementation of anonymity, drawing posts, and comment threads. 
 
 ## Limitations
 The main limitations for this project were accessing the target users and time constraints. User testing had to mostly be done with the general public rather than the intended users of teachers and students. Feedback was received from two people who would have a real life application for this project, and while this feedback was very valuable, it would have been favourable to have more testing sessions with the intended users. The time constraints also meant the project had to be hardcoded and therefore not have the amount of interaction we would have liked. The prototype, however, was definitely sufficient for demonstrating how the system would work.   
 
 ## Future Considerations
-- Adding comments to posts
-- Different reacts
-- Badges
+Future considerations are potential elements of DigiLit that cropped up over the semester but lacked either the design or testing resources to be feasibly implemented into the final prototype. Nevertheless, for theoretical future iterations of the system, these elements are worth investigating. 
+
+Expanding upon the tangible interaction of the design, written posts could be joined by drawing posts that allow artwork or diagrams instead of just handwriting. This would add picture posts to DigiLit and increase the diversity of content allowed on the platform. 
+
+Expanding upon the social media aspects of the design, depth could be added in a multitude of ways. This includes allowing responses/comments on posts, adding different emotion reacts instead of just likes/stars, and adding badges for students who have received a certain amount of likes across their posts to reward positive engagement with the system.
 
 # Distribution of Work 
 ###  Zoe Arnold 
