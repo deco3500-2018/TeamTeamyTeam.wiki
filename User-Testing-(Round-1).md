@@ -26,26 +26,33 @@ User 1-3 completed all tasks successfully (3/10/2018)
 
 ### Answered Questions 
 **1. How did you find navigating through this technology? (on a scale of 1 = super easy to 5 = extremely hard)**
+
 General Comments: All users found it super easy (1) on the scale of 1-5. 
 
 **2. Was the colour scheme relevant to the target demographic (children and teachers)?**
+
 General Comments: All users agreed that the colour scheme was relevant to the target demographic. 
 
 **3. What do you think “starring” a students post would do?**
+
 General Comments: All users somewhat to fully understood the usage of "starring" a child's post. 
 
 **4. Do you understand the difference in sections (review or live)? What did you think they represented?**
+
 General Comments: All users understood the teacher would have some sort of influence over the children's posts before uploaded. 
 
 
 **5. Do you think it is necessary for teachers to have to approve messages the students try to upload?**
+
 General Comments: One user agreed that the teacher should filter the children's comments. Whilst the other responses commented that it might be a lot of work for the teacher to keep up with approving the comments and it might be easier to have all comments live and the teacher can choose to go through the comments and delete any they think are inappropriate. Another user commented that the team might get more of a lesson to kids about social media if we allow unfiltered comments, because the teacher could intervene and start the conversation about how they utilized social media in a negative way. 
 
 **6. What do you think the stars next to the student’s name represent?** 
+
 General Comments: The majority of user's did understand what the stars besides the student's names were however did comment that they could be easily confused with the starring a student's comment. The rest of users could not figure out what the stars meant. 
 
 
 **7. Do you have any suggestions or improvements for this prototype?**
+
 General Comments: The main suggestions for improving the prototype were including profiles for the students, comments on posts and more interaction with the teacher and student through Digilit. It was also suggested that the students get more freedom to post whatever they want and also incorporating more elements of "the public image". 
 
 ## Summary/Analysis 
