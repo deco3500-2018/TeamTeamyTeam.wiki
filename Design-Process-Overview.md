@@ -1,4 +1,3 @@
-**Maximum 1000 words**
 # Conference Poster & Promotional Material 
 ## Poster 
 ![Promotional poster](https://i.imgur.com/pIft2Xk.jpg)
@@ -40,18 +39,14 @@ The prototype is designed to be run on a specific setup (see the [Showcase](http
 The problem space established by the group was teaching teacher's to education students around being responsible online. Digilit does this with the target audience of kids from 7-11, this age has been established because of research conducted that said kids usually discover social media around the age of 12. Our project hopes to establish responsible interactions on social media before the students have the chance to access it for themselves. It does this by allowing students to post to a forum like website and speak their minds in a safe learning environment. Teacher's have their own interactive screen that can monitor the student's comments, they can also enable deleting comments if they see something inappropriate. The teacher can then send a message to the student over email explaining why the comment was deleted. This gives the students the freedom to post anything like social media does, however our prototype has an educational barrier to help children understand that online is public information.  
 
 # Process 
-* how did you tackle this problem? Use images and extended captions to
-explain the design process and how your ideas evolved. Mention any limitations and
-relevant theory.
+The team used an iterative design process on the DigiLit project, with an ongoing cycle of Designing, Prototyping, Evaluating, and Analyzing. The following sections chronicle each stage of this process, showing what design elements changed between each prototype, and the research that was evaluated and analyzed to lead to these changes. 
 
 ## Requirements Gathering and Research
 Theme/domain
 A summary of the domain and problem space can be seen in the [proposal document.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Proposal)
 
 ## Brainstorming Ideas/Sketches
-Tangible computing
-Rough sketches
-UML
+After forming around the domain and problem space, the team began to brainstorm potential elements of a design that could address these issues. Early on, taking the design in the direction of tangible computing within the classroom was an interest. As the idea began to grow and take shape, rough sketches were drawn up (see [Wireframes](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Wireframes)), and a text-based UML/system description was written to help solidify the teams understanding of the interaction flow and highlight any issues (see [UML Guide](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/UML-Guide)).
 
 ## A/B Testing UI wireframes
 Two wireframes were tested to decide on the best interface for DigiLit. The following wireframes were used for the testing session:
