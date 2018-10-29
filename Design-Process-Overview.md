@@ -14,7 +14,7 @@ To view the completed final prototype click [here.](https://deco3500-2018.github
 ## Instructions of Use 
 
 ### Note:
-The prototype is designed to be run on a specific setup (see 'Showcase' section), with a laptop and a monitor acting as the teacher and student sides of the system interaction, respectively. It will still function on a normal setup, but it will be oddly spaced and horizontally scrollable. 
+The prototype is designed to be run on a specific setup (see the [Showcase](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Design-Process-Overview#showcase) section), with a laptop and a monitor acting as the teacher and student sides of the system interaction, respectively. It will still function on a normal setup, but it will be oddly spaced and horizontally scrollable. 
 ### Student's Instructions: 
 1. Write/Pick a message in response to the question presented on the screen. 
 2. Insert the message into the scanner. 
@@ -43,6 +43,7 @@ The problem space established by the group was teaching teacher's to education s
 * how did you tackle this problem? Use images and extended captions to
 explain the design process and how your ideas evolved. Mention any limitations and
 relevant theory.
+
 ## Requirements Gathering and Research
 Theme/domain
 A summary of the domain and problem space can be seen in the [proposal document.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Proposal)
@@ -74,7 +75,8 @@ The high fidelity prototype was created in HTML, CSS and JavaScript. The user te
 - handwriting may be messy and therefore not recognised, however this is intentional in the design as it would improve the children's handwriting skills
 
 ## Showcase
-
+**Showcase setup**
+![](https://i.imgur.com/hdUzi4S.jpg)
 ## Limitations
 The main limitations for this project were accessing the target users and time constraints. User testing had to mostly be done with the general public rather than the intended users of teachers and students. Feedback was received from two people who would have a real life application for this project, and while this feedback was very valuable, it would have been favourable to have more testing sessions with the intended users. The time constraints also meant the project had to be hardcoded and therefore not have the amount of interaction we would have liked. The prototype, however, was definitely sufficient for demonstrating how the system would work.   
 
