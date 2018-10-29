@@ -1,8 +1,10 @@
-# Conference Poster & Promotional Material 
+# Conference Poster & Supporting Material 
 ## Poster 
 ![Promotional poster](https://i.imgur.com/pIft2Xk.jpg)
 ## Brochure 
 ![Each side of the promotional brochure](https://i.imgur.com/SE5Ee1e.jpg)
+## 'Scannable' Student Writing Sheets 
+![Writing Sheet](https://i.imgur.com/Wl61Gdp.jpg)
 ## Short Pitch Outline  
 DigiLit is a piece of classroom-based social technology that benefits both teachers and students. Students scan in their handwritten responses to questions or a class discussion, and those responses are posted to the social feed using handwriting detection. The system also provides an engaging way for students to work and learn, and incentivises good work, while also subtly teaching them the benefits, downfalls, and best use of social media. For teachers, it allows them to set and organise a much more responsive and effective teaching method when compared to conventional methods such as lecturing or worksheets.
 
@@ -65,17 +67,21 @@ The questions asked, general results, and changes implemented from the user test
 The high fidelity prototype was created in HTML, CSS and JavaScript. The user testing tasks, questions and general responses can be seen [here.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/User-Testing-(Round-2)) All the responses can be seen [here](https://docs.google.com/document/d/1oAo_hn9FGCnARkhcrrVgRACuSmlzmkXokoOAsCoI0ao/edit?usp=sharing) (access will need to be granted.)
 ![high fidelity prototype](https://i.imgur.com/BJ8sdOQ.png)
 - Delete was changed to submit
-- picture posts for younger children
-- handwriting may be messy and therefore not recognised, however this is intentional in the design as it would improve the children's handwriting skills
+- Picture posts for younger children
+- Handwriting may be messy and therefore not recognised, however this is intentional in the design, as it would improve the children's handwriting skills
 
 ## Showcase
 **Showcase setup**
 ![](https://i.imgur.com/hdUzi4S.jpg)
+While the showcase was a time to show off the work TeamTeamyTeam had put into DigiLit over the semester, it was also an opportune time to gather one last round of user feedback. While no strict testing process was followed, most users interacted with the system in the intended way (Steps 1 - 4). Overall, feedback was very positive and served to reinforce the changes made to the system based on previous user requirements. Importantly, we gained feedback from a Research and Schools Outreach Officer, who gave us the first-hand classroom insight that we'd struggled to test on during the semester. 
+
 ## Limitations
 The main limitations for this project were accessing the target users and time constraints. User testing had to mostly be done with the general public rather than the intended users of teachers and students. Feedback was received from two people who would have a real life application for this project, and while this feedback was very valuable, it would have been favourable to have more testing sessions with the intended users. The time constraints also meant the project had to be hardcoded and therefore not have the amount of interaction we would have liked. The prototype, however, was definitely sufficient for demonstrating how the system would work.   
 
 ## Future Considerations
 - Adding comments to posts
+- Different reacts
+- Badges
 
 # Distribution of Work 
 ###  Zoe Arnold 
