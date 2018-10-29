@@ -42,7 +42,6 @@ The problem space established by the group was teaching teacher's to education s
 The team used an iterative design process on the DigiLit project, with an ongoing cycle of Designing, Prototyping, Evaluating, and Analyzing. The following sections chronicle each stage of this process, showing what design elements changed between each prototype, and the research that was evaluated and analyzed to lead to these changes. 
 
 ## Requirements Gathering and Research
-Theme/domain
 A summary of the domain and problem space can be seen in the [proposal document.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Proposal)
 
 ## Brainstorming Ideas/Sketches
