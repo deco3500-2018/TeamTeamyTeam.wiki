@@ -1,6 +1,6 @@
 ## Standup 1
 ### Week 9 
-For the first stand-up 
+The first stand-up was about discussing the technology the team was going to implement. We originally considered using a database to convey information from one place to another. However, the team lacked some knowledge in this area and decided to just display the one website page across two monitors. This was easier as well as saving the team some time to focus on other more important areas of the prototype. 
 
 ## Standup 2
 ### Week 11
