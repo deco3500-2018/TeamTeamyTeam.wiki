@@ -19,9 +19,6 @@
 8. How would you improve the application?
 
 ## Results 
-### Observations
-Put observations here!
-
 ### General Responses: 
 **1. What are your beliefs on utilizing social media?**
 
