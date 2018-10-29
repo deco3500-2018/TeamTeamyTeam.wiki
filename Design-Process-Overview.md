@@ -13,6 +13,8 @@ To view the completed final prototype click [here.](https://deco3500-2018.github
 
 ## Instructions of Use 
 
+### Note:
+The prototype is designed to be run on a specific setup (see 'Showcase' section), with a laptop and a monitor acting as the teacher and student sides of the system interaction, respectively. It will still function on a normal setup, but it will be oddly spaced and horizontally scrollable. 
 ### Student's Instructions: 
 1. Write/Pick a message in response to the question presented on the screen. 
 2. Insert the message into the scanner. 
