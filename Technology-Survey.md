@@ -16,7 +16,7 @@ Figure 3: Hardcoded posts.
 
 A database is no longer required now that the posts are hardcoded as the posts are being moved around on the one index page. Posts first appear in the first column, and when they are approved the post div moves to columns 2 and 3. To give the illusion that the application is working across multiple monitors, the index file is larger than the size of the window, meaning the window can be extended across two monitors to look like the devices are communicating and the posts are moving between the monitors. Testing this set up can be seen in Figure . 
 
-![Two monitors](https://lh5.googleusercontent.com/rZhyxnCak-REzMAw3Hxl68dTlZNvGxWUlojdt2kvnH-pe9A-b7l2unH1lDhs1Wj2BKFj2dTU1666GYm_oUYa=w1438-h679-rw)
+![Two monitors](https://lh3.googleusercontent.com/16jl6hQgR3Rui_EEZLO8FpWP2noRZyKLnvLzrRXzxo90UYLI5C-u_AA7dQey7wonRsRCES_cDGOeqSF9Ihyd=w1438-h679-rw)
 Figure 4: Displaying DigiLit across two monitors.
 
  
