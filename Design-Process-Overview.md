@@ -57,7 +57,7 @@ Two wireframes were tested to decide on the best interface for DigiLit. The foll
 **Option B**
 ![](https://imgur.com/02QpcQj.jpg)
 
-From A/B testing, it was discovered that option B was the preferred interface, however aspects of option A were incorporated into the design, such as the coloured tabs and the logo. The settings icon and account icon were also included in the design so that the teacher could change the settings, manage the students' barcodes, edit their names, flag, or delete a user. 
+From A/B testing, it was discovered that option B was the preferred interface, however aspects of option A were incorporated into the design, such as the coloured tabs and the logo. The settings icon and account icon were also included in the design so that the teacher could change the settings, manage the students' barcodes, edit their names, flag, or delete a user. The iterated wireframes can be seen in [wireframes.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Wireframes)
 
 ## Low Fidelity Digital Prototype
 The low fidelity prototype was created in marvel and can be seen here: https://marvelapp.com/35fbb83 
