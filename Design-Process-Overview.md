@@ -44,7 +44,7 @@ The problem space established by the group was teaching teacher's to education s
 The team used an iterative design process on the DigiLit project, with an ongoing cycle of Designing, Prototyping, Evaluating, and Analyzing. The following sections chronicle each stage of this process, showing what design elements changed between each prototype, and the research that was evaluated and analyzed to lead to these changes. 
 
 ## Requirements Gathering and Research
-A summary of the domain and problem space can be seen in the [proposal document.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Proposal)
+A summary of the domain and problem space can be seen in the [proposal document.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Proposal) The summary of findings as part of requirements gathering can be seen [here](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Requirements-Gathering), and the raw responses can be seen here
 
 ## Brainstorming Ideas/Sketches
 After forming around the domain and problem space, the team began to brainstorm potential elements of a design that could address these issues. Early on, taking the design in the direction of tangible computing within the classroom was an interest. As the idea began to grow and take shape, rough sketches were drawn up (see [Wireframes](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/Wireframes)), and a text-based UML/system description was written to help solidify the teams understanding of the interaction flow and highlight any issues (see [UML Guide](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/UML-Guide)).
