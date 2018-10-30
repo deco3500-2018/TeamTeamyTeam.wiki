@@ -29,7 +29,7 @@ yes very important
 
 
 
-## General public:
+## Summary of Responses from General public:
 
 Q1. What age did you start engaging with social media? What platforms?
 13-17 Facebook
