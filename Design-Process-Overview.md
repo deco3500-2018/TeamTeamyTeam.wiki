@@ -115,9 +115,11 @@ Expanding upon the social media aspects of the design, depth could be added in a
 - Proposal/Team Charter Documentation 
 
 # References
-Qr Code Generator. (2018). [online] Available at: https://www.qr-code-generator.com/ [Accessed 19 Oct. 2018].   
-
 Miedinger, M. and Hoffman, E. (1961). Helvetica® font family | Linotype.com. [online] Linotype.com. Available at: https://www.linotype.com/1308886/helvetica-family.html.  
   
 DiAngelo, M. (2013). Blop Sounds | Effects | Sound Bites. [online] Soundbible.com. Available at: http://soundbible.com/2067-Blop.html [Accessed 23 Oct. 2018].
+
+Qr Code Generator. (2018). [online] Available at: https://www.qr-code-generator.com/ [Accessed 19 Oct. 2018].   
+
+
 
