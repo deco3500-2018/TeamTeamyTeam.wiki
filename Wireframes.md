@@ -9,8 +9,10 @@ The group got together and discussed how each interface design would look. The t
 After the interfaces were established, a series of rough wireframes were created based on initial designs.
 
 ## Rough Wireframes
+### Wireframes A
 ![](https://i.imgur.com/1xsBMjv.png)
 
+### Wireframe B
 ![rough wireframe 2](https://camo.githubusercontent.com/39717d2a4ab72723596dc909f881294e23ba2bbe/68747470733a2f2f696d6775722e636f6d2f3032517063516a2e6a7067)
 
 # Secondary Wireframes 
