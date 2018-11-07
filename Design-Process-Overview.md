@@ -65,7 +65,7 @@ The questions asked, general results, and changes implemented from the user test
 
 ## High Fidelity Digital Prototype
 The high fidelity prototype was created in HTML, CSS and JavaScript. The user testing tasks, questions and general responses can be seen [here.](https://github.com/deco3500-2018/TeamTeamyTeam/wiki/User-Testing-(Round-2)) All the responses can be seen [here](https://docs.google.com/document/d/1oAo_hn9FGCnARkhcrrVgRACuSmlzmkXokoOAsCoI0ao/edit?usp=sharing) (access will need to be granted.)
-![high fidelity prototype](https://i.imgur.com/BJ8sdOQ.png)
+![high fidelity prototype](https://i.imgur.com/4fLa9l5.jpg)
 - Delete was changed to submit
 - Picture posts for younger children
 - Handwriting may be messy and therefore not recognised, however this is intentional in the design, as it would improve the children's handwriting skills
